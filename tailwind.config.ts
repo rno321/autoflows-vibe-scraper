@@ -78,16 +78,16 @@ export default {
       },
       backgroundImage: {
         "gradient-ocean": "var(--gradient-ocean)",
-        "gradient-gold": "var(--gradient-gold)",
-        "gradient-elite": "var(--gradient-elite)",
+        "gradient-breeze": "var(--gradient-breeze)",
+        "gradient-wave": "var(--gradient-wave)",
         "gradient-subtle": "var(--gradient-subtle)",
         "gradient-glow": "var(--gradient-glow)",
       },
       boxShadow: {
         "luxury": "var(--shadow-luxury)",
         "glow": "var(--shadow-glow)",
-        "gold": "var(--shadow-gold)",
-        "elite": "var(--shadow-elite)",
+        "ocean": "var(--shadow-ocean)",
+        "wave": "var(--shadow-wave)",
         "card": "var(--shadow-card)",
       },
       transitionTimingFunction: {

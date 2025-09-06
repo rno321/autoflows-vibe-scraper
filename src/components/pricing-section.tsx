@@ -133,7 +133,7 @@ const PricingSection = () => {
                   <Button 
                     className={`w-full mb-6 ${
                       plan.popular 
-                        ? "bg-gradient-gold hover:shadow-gold" 
+                        ? "bg-gradient-wave hover:shadow-wave" 
                         : ""
                     }`}
                     variant={plan.buttonVariant}

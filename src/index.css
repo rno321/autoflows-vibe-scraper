@@ -6,66 +6,66 @@
 
 @layer base {
   :root {
-    /* Light mode - Navy Gold Elite palette */
-    --background: 0 0% 98%;
-    --foreground: 202 95% 10%;
+    /* Light mode - Ocean Breeze palette */
+    --background: 204 100% 98%;
+    --foreground: 236 94% 19%;
 
-    --card: 0 0% 99%;
-    --card-foreground: 202 95% 10%;
+    --card: 204 100% 99%;
+    --card-foreground: 236 94% 19%;
 
-    --popover: 0 0% 99%;
-    --popover-foreground: 202 95% 10%;
+    --popover: 204 100% 99%;
+    --popover-foreground: 236 94% 19%;
 
-    /* Yale Blue primary */
-    --primary: 202 100% 20%;
-    --primary-foreground: 0 0% 98%;
-    --primary-glow: 202 100% 30%;
+    /* Federal Blue primary */
+    --primary: 236 94% 19%;
+    --primary-foreground: 204 100% 98%;
+    --primary-glow: 236 94% 35%;
 
-    /* Oxford Blue secondary */
-    --secondary: 202 100% 12%;
-    --secondary-foreground: 0 0% 98%;
+    /* Honolulu Blue secondary */
+    --secondary: 202 100% 36%;
+    --secondary-foreground: 204 100% 98%;
 
-    /* Rich Black accent */
-    --accent: 202 100% 3%;
-    --accent-foreground: 0 0% 98%;
+    /* Pacific Cyan accent */
+    --accent: 192 100% 42%;
+    --accent-foreground: 236 94% 19%;
 
-    /* Light muted */
-    --muted: 0 0% 90%;
-    --muted-foreground: 202 50% 35%;
+    /* Non-photo Blue muted */
+    --muted: 193 80% 75%;
+    --muted-foreground: 236 50% 35%;
 
-    /* Light subtle */
-    --subtle: 0 0% 95%;
-    --subtle-foreground: 202 95% 10%;
+    /* Light Cyan subtle */
+    --subtle: 193 71% 89%;
+    --subtle-foreground: 236 94% 19%;
 
-    /* Mikado Yellow for highlights */
-    --warning: 49 100% 50%;
-    --warning-foreground: 202 95% 10%;
+    /* Pacific Cyan for highlights */
+    --warning: 192 100% 42%;
+    --warning-foreground: 236 94% 19%;
 
-    /* Gold for CTAs */
-    --cta: 48 100% 52%;
-    --cta-foreground: 202 95% 10%;
+    /* Honolulu Blue for CTAs */
+    --cta: 202 100% 36%;
+    --cta-foreground: 204 100% 98%;
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
+    --destructive-foreground: 204 100% 98%;
 
-    --border: 0 0% 85%;
-    --input: 0 0% 90%;
-    --ring: 48 100% 52%;
+    --border: 193 50% 85%;
+    --input: 193 50% 90%;
+    --ring: 192 100% 42%;
 
     --radius: 0.75rem;
 
     /* Gradients */
     --gradient-ocean: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)), hsl(var(--accent)));
-    --gradient-gold: linear-gradient(135deg, hsl(var(--cta)), hsl(var(--warning)));
-    --gradient-elite: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--primary)));
+    --gradient-breeze: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--warning)));
+    --gradient-wave: linear-gradient(135deg, hsl(var(--secondary)), hsl(var(--accent)));
     --gradient-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(var(--subtle)));
-    --gradient-glow: linear-gradient(135deg, hsl(var(--primary) / 0.1), hsl(var(--cta) / 0.1));
+    --gradient-glow: linear-gradient(135deg, hsl(var(--primary) / 0.1), hsl(var(--accent) / 0.1));
 
     /* Shadows */
     --shadow-luxury: 0 20px 40px -10px hsl(var(--primary) / 0.15);
-    --shadow-glow: 0 0 60px hsl(var(--cta) / 0.3);
-    --shadow-gold: 0 0 40px hsl(var(--cta) / 0.25);
-    --shadow-elite: 0 0 50px hsl(var(--primary) / 0.2);
+    --shadow-glow: 0 0 60px hsl(var(--accent) / 0.3);
+    --shadow-ocean: 0 0 40px hsl(var(--secondary) / 0.25);
+    --shadow-wave: 0 0 50px hsl(var(--accent) / 0.2);
     --shadow-card: 0 10px 30px -5px hsl(var(--primary) / 0.1);
 
     /* Animations */
@@ -90,65 +90,65 @@
   }
 
   .dark {
-    /* Dark mode - Navy Gold Elite inverted */
-    --background: 202 100% 3%;
-    --foreground: 0 0% 95%;
+    /* Dark mode - Ocean Breeze palette inverted */
+    --background: 236 94% 4.9%;
+    --foreground: 193 71% 92%;
 
-    --card: 202 95% 5%;
-    --card-foreground: 0 0% 95%;
+    --card: 236 84% 4.9%;
+    --card-foreground: 193 71% 92%;
 
-    --popover: 202 95% 5%;
-    --popover-foreground: 0 0% 95%;
+    --popover: 236 84% 4.9%;
+    --popover-foreground: 193 71% 92%;
 
-    /* Gold primary in dark */
-    --primary: 48 100% 52%;
-    --primary-foreground: 202 100% 3%;
-    --primary-glow: 49 100% 60%;
+    /* Light cyan primary in dark */
+    --primary: 193 71% 89%;
+    --primary-foreground: 236 94% 19%;
+    --primary-glow: 193 80% 75%;
 
-    /* Yale Blue secondary in dark */
-    --secondary: 202 100% 30%;
-    --secondary-foreground: 0 0% 95%;
+    /* Pacific cyan secondary in dark */
+    --secondary: 192 100% 42%;
+    --secondary-foreground: 236 94% 19%;
 
-    /* Oxford Blue accent in dark */
-    --accent: 202 100% 20%;
-    --accent-foreground: 0 0% 95%;
+    /* Honolulu blue accent in dark */
+    --accent: 202 100% 36%;
+    --accent-foreground: 193 71% 92%;
 
-    /* Dark muted */
-    --muted: 202 50% 15%;
-    --muted-foreground: 0 0% 70%;
+    /* Federal blue muted in dark */
+    --muted: 236 50% 25%;
+    --muted-foreground: 193 50% 70%;
 
     /* Dark subtle */
-    --subtle: 202 70% 8%;
-    --subtle-foreground: 0 0% 90%;
+    --subtle: 236 70% 15%;
+    --subtle-foreground: 193 71% 89%;
 
-    /* Mikado Yellow for highlights in dark */
-    --warning: 49 100% 60%;
-    --warning-foreground: 202 100% 3%;
+    /* Pacific Cyan for highlights in dark */
+    --warning: 192 100% 52%;
+    --warning-foreground: 236 94% 19%;
 
-    /* Gold for CTAs in dark */
-    --cta: 48 100% 62%;
-    --cta-foreground: 202 100% 3%;
+    /* Honolulu Blue for CTAs in dark */
+    --cta: 202 100% 46%;
+    --cta-foreground: 193 71% 92%;
 
     --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 0 0% 95%;
+    --destructive-foreground: 193 71% 92%;
 
-    --border: 202 50% 12%;
-    --input: 202 50% 10%;
-    --ring: 48 100% 52%;
+    --border: 236 50% 20%;
+    --input: 236 50% 18%;
+    --ring: 192 100% 42%;
 
     /* Dark gradients */
     --gradient-ocean: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)), hsl(var(--accent)));
-    --gradient-gold: linear-gradient(135deg, hsl(var(--cta)), hsl(var(--warning)));
-    --gradient-elite: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--primary)));
+    --gradient-breeze: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--warning)));
+    --gradient-wave: linear-gradient(135deg, hsl(var(--secondary)), hsl(var(--accent)));
     --gradient-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(var(--subtle)));
-    --gradient-glow: linear-gradient(135deg, hsl(var(--cta) / 0.2), hsl(var(--primary) / 0.1)));
+    --gradient-glow: linear-gradient(135deg, hsl(var(--accent) / 0.2), hsl(var(--primary) / 0.1)));
 
-    /* Dark shadows with gold glow */
-    --shadow-luxury: 0 20px 40px -10px hsl(var(--primary) / 0.25);
-    --shadow-glow: 0 0 80px hsl(var(--cta) / 0.4);
-    --shadow-gold: 0 0 60px hsl(var(--cta) / 0.35);
-    --shadow-elite: 0 0 70px hsl(var(--primary) / 0.3);
-    --shadow-card: 0 10px 30px -5px hsl(var(--primary) / 0.15);
+    /* Dark shadows with glow */
+    --shadow-luxury: 0 20px 40px -10px hsl(var(--accent) / 0.2);
+    --shadow-glow: 0 0 80px hsl(var(--primary) / 0.4);
+    --shadow-ocean: 0 0 60px hsl(var(--accent) / 0.3);
+    --shadow-wave: 0 0 70px hsl(var(--secondary) / 0.35);
+    --shadow-card: 0 10px 30px -5px hsl(var(--accent) / 0.15);
   }
 }
 
