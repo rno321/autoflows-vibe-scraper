@@ -11,8 +11,8 @@ const HeroSection = () => {
       <div className="max-w-7xl mx-auto">
         <div className="text-center max-w-4xl mx-auto">
           {/* Badge */}
-          <div className="inline-flex items-center space-x-2 bg-gradient-glow backdrop-blur-sm rounded-full px-6 py-2 mb-8 border border-accent/20">
-            <Sparkles className="h-4 w-4 text-accent" />
+          <div className="inline-flex items-center space-x-2 bg-gradient-glow backdrop-blur-sm rounded-full px-6 py-2 mb-8 border border-warning/20">
+            <Sparkles className="h-4 w-4 text-warning" />
             <span className="text-sm font-medium">Launching Soon - Join the Waitlist</span>
           </div>
 
@@ -43,7 +43,7 @@ const HeroSection = () => {
                 className="flex-1 h-12 bg-card/50 backdrop-blur-sm border-accent/30 focus:border-accent"
               />
               <Button 
-                className="h-12 px-8 bg-gradient-ocean hover:shadow-glow transition-all duration-300"
+                className="h-12 px-8 bg-gradient-warm hover:shadow-warm transition-all duration-300"
                 disabled={!email}
               >
                 Join Waitlist

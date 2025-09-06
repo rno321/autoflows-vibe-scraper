@@ -46,7 +46,7 @@ const Navigation = () => {
             <Button variant="outline" className="border-accent/50 hover:bg-accent/10">
               Sign In
             </Button>
-            <Button className="bg-gradient-ocean hover:shadow-glow transition-all duration-300">
+            <Button className="bg-gradient-warm hover:shadow-warm transition-all duration-300">
               Join Waitlist
             </Button>
           </div>
@@ -83,7 +83,7 @@ const Navigation = () => {
                 <Button variant="outline" className="border-accent/50">
                   Sign In
                 </Button>
-                <Button className="bg-gradient-ocean">
+                <Button className="bg-gradient-warm">
                   Join Waitlist
                 </Button>
               </div>

@@ -44,6 +44,14 @@ export default {
           DEFAULT: "hsl(var(--subtle))",
           foreground: "hsl(var(--subtle-foreground))",
         },
+        warning: {
+          DEFAULT: "hsl(var(--warning))",
+          foreground: "hsl(var(--warning-foreground))",
+        },
+        cta: {
+          DEFAULT: "hsl(var(--cta))",
+          foreground: "hsl(var(--cta-foreground))",
+        },
         popover: {
           DEFAULT: "hsl(var(--popover))",
           foreground: "hsl(var(--popover-foreground))",
@@ -70,12 +78,14 @@ export default {
       },
       backgroundImage: {
         "gradient-ocean": "var(--gradient-ocean)",
+        "gradient-warm": "var(--gradient-warm)",
         "gradient-subtle": "var(--gradient-subtle)",
         "gradient-glow": "var(--gradient-glow)",
       },
       boxShadow: {
         "luxury": "var(--shadow-luxury)",
         "glow": "var(--shadow-glow)",
+        "warm": "var(--shadow-warm)",
         "card": "var(--shadow-card)",
       },
       transitionTimingFunction: {
