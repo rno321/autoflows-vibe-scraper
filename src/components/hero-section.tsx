@@ -43,7 +43,7 @@ const HeroSection = () => {
                 className="flex-1 h-12 bg-card/50 backdrop-blur-sm border-accent/30 focus:border-accent"
               />
               <Button 
-                className="h-12 px-8 bg-gradient-fire hover:shadow-fire transition-all duration-300"
+                className="h-12 px-8 bg-gradient-gold hover:shadow-gold transition-all duration-300"
                 disabled={!email}
               >
                 Join Waitlist
