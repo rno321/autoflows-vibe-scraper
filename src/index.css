@@ -6,64 +6,66 @@
 
 @layer base {
   :root {
-    /* Light mode - Sky & Ocean palette */
-    --background: 201 100% 98%;
-    --foreground: 201 93% 14%;
+    /* Light mode - Warm Bold palette */
+    --background: 48 44% 96%;
+    --foreground: 201 100% 14%;
 
-    --card: 201 100% 99%;
-    --card-foreground: 201 93% 14%;
+    --card: 48 44% 98%;
+    --card-foreground: 201 100% 14%;
 
-    --popover: 201 100% 99%;
-    --popover-foreground: 201 93% 14%;
+    --popover: 48 44% 98%;
+    --popover-foreground: 201 100% 14%;
 
     /* Prussian Blue primary */
-    --primary: 201 93% 14%;
-    --primary-foreground: 201 100% 98%;
-    --primary-glow: 201 93% 25%;
+    --primary: 201 100% 14%;
+    --primary-foreground: 48 44% 96%;
+    --primary-glow: 201 100% 25%;
 
-    /* Blue Green secondary */
-    --secondary: 195 66% 44%;
-    --secondary-foreground: 201 100% 98%;
+    /* Orange Wheel secondary */
+    --secondary: 26 100% 48%;
+    --secondary-foreground: 201 100% 14%;
 
-    /* Sky Blue accent */
-    --accent: 201 60% 72%;
-    --accent-foreground: 201 93% 14%;
+    /* Fire Engine Red accent */
+    --accent: 0 67% 50%;
+    --accent-foreground: 48 44% 96%;
 
-    /* Sky Blue muted */
-    --muted: 201 60% 85%;
+    /* Vanilla muted */
+    --muted: 48 44% 82%;
     --muted-foreground: 201 50% 35%;
 
-    /* Sky Blue subtle */
-    --subtle: 201 60% 92%;
-    --subtle-foreground: 201 93% 14%;
+    /* Vanilla subtle */
+    --subtle: 48 44% 87%;
+    --subtle-foreground: 201 100% 14%;
 
-    /* Selective Yellow for highlights */
-    --warning: 43 100% 52%;
-    --warning-foreground: 201 93% 14%;
+    /* Xanthous for highlights */
+    --warning: 43 98% 64%;
+    --warning-foreground: 201 100% 14%;
 
-    /* UT Orange for CTAs */
-    --cta: 25 100% 49%;
-    --cta-foreground: 201 100% 98%;
+    /* Fire Engine Red for CTAs */
+    --cta: 0 67% 50%;
+    --cta-foreground: 48 44% 96%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 201 100% 98%;
+    --destructive: 0 67% 50%;
+    --destructive-foreground: 48 44% 96%;
 
-    --border: 201 50% 85%;
-    --input: 201 50% 90%;
-    --ring: 195 66% 44%;
+    --border: 48 30% 75%;
+    --input: 48 30% 85%;
+    --ring: 0 67% 50%;
 
     --radius: 0.75rem;
 
     /* Gradients */
     --gradient-ocean: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)), hsl(var(--accent)));
-    --gradient-warm: linear-gradient(135deg, hsl(var(--cta)), hsl(var(--warning)));
+    --gradient-warm: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--warning)));
+    --gradient-fire: linear-gradient(135deg, hsl(var(--cta)), hsl(var(--secondary)));
     --gradient-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(var(--subtle)));
-    --gradient-glow: linear-gradient(135deg, hsl(var(--primary) / 0.1), hsl(var(--accent) / 0.1));
+    --gradient-glow: linear-gradient(135deg, hsl(var(--primary) / 0.1), hsl(var(--warning) / 0.1));
 
     /* Shadows */
     --shadow-luxury: 0 20px 40px -10px hsl(var(--primary) / 0.15);
-    --shadow-glow: 0 0 60px hsl(var(--accent) / 0.3);
-    --shadow-warm: 0 0 40px hsl(var(--cta) / 0.2);
+    --shadow-glow: 0 0 60px hsl(var(--warning) / 0.3);
+    --shadow-warm: 0 0 40px hsl(var(--accent) / 0.2);
+    --shadow-fire: 0 0 50px hsl(var(--cta) / 0.25);
     --shadow-card: 0 10px 30px -5px hsl(var(--primary) / 0.1);
 
     /* Animations */
@@ -88,62 +90,64 @@
   }
 
   .dark {
-    /* Dark mode - Sky & Ocean palette inverted */
-    --background: 201 93% 8%;
-    --foreground: 201 60% 92%;
+    /* Dark mode - Warm Bold palette inverted */
+    --background: 201 100% 8%;
+    --foreground: 48 44% 92%;
 
     --card: 201 80% 10%;
-    --card-foreground: 201 60% 92%;
+    --card-foreground: 48 44% 92%;
 
     --popover: 201 80% 10%;
-    --popover-foreground: 201 60% 92%;
+    --popover-foreground: 48 44% 92%;
 
-    /* Sky Blue primary in dark */
-    --primary: 201 60% 72%;
-    --primary-foreground: 201 93% 14%;
-    --primary-glow: 201 60% 82%;
+    /* Vanilla primary in dark */
+    --primary: 48 44% 82%;
+    --primary-foreground: 201 100% 14%;
+    --primary-glow: 48 44% 90%;
 
-    /* Blue Green secondary in dark */
-    --secondary: 195 66% 44%;
-    --secondary-foreground: 201 100% 98%;
+    /* Orange Wheel secondary in dark */
+    --secondary: 26 100% 58%;
+    --secondary-foreground: 201 100% 14%;
 
-    /* Prussian Blue accent in dark */
-    --accent: 201 93% 25%;
-    --accent-foreground: 201 60% 92%;
+    /* Fire Engine Red accent in dark */
+    --accent: 0 67% 60%;
+    --accent-foreground: 48 44% 92%;
 
     /* Dark muted */
     --muted: 201 50% 25%;
-    --muted-foreground: 201 50% 70%;
+    --muted-foreground: 48 30% 70%;
 
     /* Dark subtle */
     --subtle: 201 70% 15%;
-    --subtle-foreground: 201 60% 89%;
+    --subtle-foreground: 48 44% 89%;
 
-    /* Selective Yellow for highlights in dark */
-    --warning: 43 100% 62%;
-    --warning-foreground: 201 93% 14%;
+    /* Xanthous for highlights in dark */
+    --warning: 43 98% 70%;
+    --warning-foreground: 201 100% 14%;
 
-    /* UT Orange for CTAs in dark */
-    --cta: 25 100% 59%;
-    --cta-foreground: 201 100% 98%;
+    /* Fire Engine Red for CTAs in dark */
+    --cta: 0 67% 60%;
+    --cta-foreground: 48 44% 92%;
 
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 201 60% 92%;
+    --destructive: 0 67% 50%;
+    --destructive-foreground: 48 44% 92%;
 
     --border: 201 50% 20%;
     --input: 201 50% 18%;
-    --ring: 195 66% 44%;
+    --ring: 0 67% 50%;
 
     /* Dark gradients */
     --gradient-ocean: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)), hsl(var(--accent)));
-    --gradient-warm: linear-gradient(135deg, hsl(var(--cta)), hsl(var(--warning)));
+    --gradient-warm: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--warning)));
+    --gradient-fire: linear-gradient(135deg, hsl(var(--cta)), hsl(var(--secondary)));
     --gradient-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(var(--subtle)));
     --gradient-glow: linear-gradient(135deg, hsl(var(--accent) / 0.2), hsl(var(--primary) / 0.1)));
 
     /* Dark shadows with glow */
     --shadow-luxury: 0 20px 40px -10px hsl(var(--accent) / 0.2);
-    --shadow-glow: 0 0 80px hsl(var(--primary) / 0.4);
-    --shadow-warm: 0 0 60px hsl(var(--cta) / 0.3);
+    --shadow-glow: 0 0 80px hsl(var(--warning) / 0.4);
+    --shadow-warm: 0 0 60px hsl(var(--accent) / 0.3);
+    --shadow-fire: 0 0 70px hsl(var(--cta) / 0.35);
     --shadow-card: 0 10px 30px -5px hsl(var(--accent) / 0.15);
   }
 }

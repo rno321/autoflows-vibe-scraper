@@ -79,7 +79,7 @@ const Footer = () => {
                   onChange={(e) => setEmail(e.target.value)}
                   className="flex-1 bg-background/50 border-accent/30"
                 />
-                <Button className="bg-gradient-warm">
+                <Button className="bg-gradient-fire">
                   Subscribe
                 </Button>
               </div>

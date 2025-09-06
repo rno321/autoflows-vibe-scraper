@@ -79,6 +79,7 @@ export default {
       backgroundImage: {
         "gradient-ocean": "var(--gradient-ocean)",
         "gradient-warm": "var(--gradient-warm)",
+        "gradient-fire": "var(--gradient-fire)",
         "gradient-subtle": "var(--gradient-subtle)",
         "gradient-glow": "var(--gradient-glow)",
       },
@@ -86,6 +87,7 @@ export default {
         "luxury": "var(--shadow-luxury)",
         "glow": "var(--shadow-glow)",
         "warm": "var(--shadow-warm)",
+        "fire": "var(--shadow-fire)",
         "card": "var(--shadow-card)",
       },
       transitionTimingFunction: {

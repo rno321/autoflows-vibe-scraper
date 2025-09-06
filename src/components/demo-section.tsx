@@ -90,7 +90,7 @@ const DemoSection = () => {
 
             <Button 
               size="lg" 
-              className="w-full bg-gradient-warm hover:shadow-warm transition-all duration-300"
+              className="w-full bg-gradient-fire hover:shadow-fire transition-all duration-300"
             >
               Request a Personal Demo
             </Button>
